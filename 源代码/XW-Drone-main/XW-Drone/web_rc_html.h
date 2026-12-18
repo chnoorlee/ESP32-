@@ -151,7 +151,7 @@ body{font-family:'Roboto Mono',Arial,"Microsoft YaHei",sans-serif;background:#3c
     <div class="status-bar">
       <div class="status-item"><span class="status-dot" id="status-dot"></span><span id="connection-text">Connecting...</span></div>
       <div class="status-item" id="armed-status-item" style="background:rgba(255,51,51,0.15)"><span id="armed-status" style="color:#ff6666">Disarmed</span></div>
-      <div class="status-item"><span>Mode</span><span id="flight-mode">自稳</span></div>
+      <div class="status-item"><span>Mode</span><span id="flight-mode">Stabilize</span></div>
       <div class="status-item"><span>Battery</span><span id="battery">-</span></div>
       <div class="status-item"><span>Latency</span><span id="latency">-</span></div>
       <div class="status-item"><span>Packet loss</span><span id="packet-loss">0%</span></div>
